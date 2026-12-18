@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">PlayBox</string>
+
+
+    <string name="games">Spiele</string>
+
+    //Pick Player Activity
+    <string name="pick_player">Wähle einen Spieler</string>
+    <string name="add_player">Spieler Hinzufügen</string>
+    <string name="player_one">Spieler 1</string>
+    <string name="player_two">Spieler 2</string>
+    <string name="startGame">Spiel starten</string>
+
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="btn_confirm">Bestätigen</string>
+
+
+    //Add Player Dialog
+    <string name="enterName">Name eingeben</string>
+
+
+    //hangman
+
+    <string name="hangman_hint">Gebe einen Buchstaben ein</string>
+    <string name="hangman_submit">Prüfen</string>
+    <string name="hangman_used_letters">Benutze Buchstaben: </string>
+    <string name="hangman_attemps">Versuche übrig: </string>
+    <string name="hangman_menue">Menü</string>
+    <string name="hangman_start_btn">Spiel starten</string>
+    <string name="hangman_menue_hint">Wort eingeben</string>
+    <string name="hangman_attemps_picker">Anzahl Versuche: </string>
+    <string name="hangman_pp_hint_wortgeber">Wort-Geber</string>
+    <string name="hangman_pp_hint_worterraeter">Wort-Erräter</string>
+    
+
+    //Profiles
+    <string name="profile_headline">Profile</string>
+
+
+</resources>

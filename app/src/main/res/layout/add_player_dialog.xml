@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        >
+
+        <EditText
+            android:id="@+id/addPlayerTextInput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="@string/enterName"
+            android:layout_gravity="center"
+            android:paddingHorizontal="80dp"
+            android:maxLength="10"
+            />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            >
+
+            <Button
+                android:id="@+id/addPlayerConfirm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_confirm"
+                android:backgroundTint="@color/tertiary"
+                />
+
+            <Button
+                android:id="@+id/addPlayerCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_cancel"
+                android:textColor="@color/primary"
+                android:backgroundTint="@android:color/transparent"
+                android:textSize="10sp"
+                />
+
+
+
+
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

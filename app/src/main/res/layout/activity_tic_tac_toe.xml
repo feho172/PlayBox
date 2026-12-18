@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Spiele.TicTacToe"
+    android:background="@drawable/bg"
+    >
+
+    <TextView
+        android:id="@+id/ttt_textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/ttt_spielfeld"
+        android:textSize="30sp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:text="... ist am Zug"
+        android:textColor="@color/white"
+        android:gravity="center"
+        />
+
+    <LinearLayout
+        android:id="@+id/ttt_spielfeld"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        >
+
+    <LinearLayout
+        android:id="@+id/row1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        >
+
+        <ImageButton
+            android:id="@+id/btn_1_1"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+        <ImageButton
+            android:id="@+id/btn_1_2"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+        <ImageButton
+            android:id="@+id/btn_1_3"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/row2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="3"
+        >
+
+        <ImageButton
+            android:id="@+id/btn_2_1"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+        <ImageButton
+            android:id="@+id/btn_2_2"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+        <ImageButton
+            android:id="@+id/btn_2_3"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/row3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="3"
+        >
+
+        <ImageButton
+            android:id="@+id/btn_3_1"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+        <ImageButton
+            android:id="@+id/btn_3_2"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+        <ImageButton
+            android:id="@+id/btn_3_3"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:src="@drawable/button_bg"
+            android:padding="5dp"
+            android:background="?android:attr/selectableItemBackground"
+            />
+    </LinearLayout>
+
+    </LinearLayout>
+
+
+</RelativeLayout>
